@@ -23,6 +23,7 @@ add_executable(eigenbook_tests
         unit/invariants_test.cpp
         unit/trace_format_test.cpp
         unit/engine_test.cpp
+        unit/checksum_test.cpp
         differential/differential_test.cpp
 )
 

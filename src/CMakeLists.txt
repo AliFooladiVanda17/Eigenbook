@@ -35,6 +35,9 @@ target_sources(eigenbook_book
         ${PROJECT_SOURCE_DIR}/include/eigenbook/util/level_bitmap.hpp
         ${PROJECT_SOURCE_DIR}/include/eigenbook/util/object_pool.hpp
         ${PROJECT_SOURCE_DIR}/include/eigenbook/util/fixed_block_resource.hpp
+        ${PROJECT_SOURCE_DIR}/include/eigenbook/util/endian_codec.hpp
+        ${PROJECT_SOURCE_DIR}/include/eigenbook/util/crc32c.hpp
+        ${PROJECT_SOURCE_DIR}/include/eigenbook/util/sha256.hpp
 )
 
 target_compile_features(eigenbook_book INTERFACE cxx_std_23)

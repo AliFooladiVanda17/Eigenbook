@@ -10,6 +10,8 @@ no release yet; the CMake project version is 0.1.0.
 
 ### Added
 
+- Integrity primitives: alignment-safe endian codecs (`util/endian_codec.hpp`), RFC 3720 CRC32C
+  (`util/crc32c.hpp`), and FIPS 180-4 SHA-256 (`util/sha256.hpp`). Requirement NFR-25.
 - Sequencer and deterministic engine core (Phase B3.1): `Command` / `SequencedCommand` (fixed
   layout, no padding), `Sequencer<Clock>` with `ManualClock` and `SteadyClock` (gap-free
   numbers, non-decreasing time), `Engine<Book>` (one book per instrument, applies only the next
