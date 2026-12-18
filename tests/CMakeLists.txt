@@ -12,6 +12,7 @@ add_executable(eigenbook_tests
         unit/histogram_test.cpp
         unit/workload_test.cpp
         unit/platform_test.cpp
+        unit/file_io_test.cpp
         unit/capacity_test.cpp
         unit/fixed_block_resource_test.cpp
         unit/hybrid_ladder_test.cpp

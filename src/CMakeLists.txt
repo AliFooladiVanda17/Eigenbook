@@ -55,11 +55,13 @@ set_target_properties(eigenbook_platform PROPERTIES EXPORT_NAME platform)
 if (WIN32)
     target_sources(eigenbook_platform PRIVATE
             platform/windows/affinity.cpp
+            platform/windows/file_io.cpp
             platform/windows/system_info.cpp)
     target_link_libraries(eigenbook_platform PRIVATE powrprof)
 elseif (CMAKE_SYSTEM_NAME STREQUAL "Linux")
     target_sources(eigenbook_platform PRIVATE
             platform/linux/affinity.cpp
+            platform/linux/file_io.cpp
             platform/linux/system_info.cpp)
     find_package(Threads REQUIRED)
     target_link_libraries(eigenbook_platform PUBLIC Threads::Threads)
@@ -75,6 +77,7 @@ target_sources(eigenbook_platform
         ${PROJECT_SOURCE_DIR}/include/eigenbook/platform/tsc.hpp
         ${PROJECT_SOURCE_DIR}/include/eigenbook/platform/cpu_info.hpp
         ${PROJECT_SOURCE_DIR}/include/eigenbook/platform/affinity.hpp
+        ${PROJECT_SOURCE_DIR}/include/eigenbook/platform/file_io.hpp
         ${PROJECT_SOURCE_DIR}/include/eigenbook/platform/system_info.hpp
 )
 

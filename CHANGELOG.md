@@ -10,6 +10,8 @@ no release yet; the CMake project version is 0.1.0.
 
 ### Added
 
+- Platform file I/O (`platform/file_io.hpp`, Windows and Linux): `PlatformFile` (append, positioned
+  read/write, `sync`, `truncate`, `size`), `atomicRename`, `syncDirectory`. Requirement NFR-26.
 - Integrity primitives: alignment-safe endian codecs (`util/endian_codec.hpp`), RFC 3720 CRC32C
   (`util/crc32c.hpp`), and FIPS 180-4 SHA-256 (`util/sha256.hpp`). Requirement NFR-25.
 - Sequencer and deterministic engine core (Phase B3.1): `Command` / `SequencedCommand` (fixed
